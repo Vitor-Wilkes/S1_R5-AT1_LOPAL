@@ -1,9 +1,23 @@
-let mensagem = "";
-let soma = 0;
+let menu = true;
+let resposta = 0;
 
-for (let i = 1; i <= 10; i++) {
-    soma = soma + i
-    mensagem = mensagem + (`${soma - i} + ${i} = ${soma}; `)
+while(menu == true) {
+    resposta = Number(prompt("(1) inserir produto\n(2) Listar produtos\n(3) Sair"));
+    switch (resposta) {
+        case 1:
+            alert("Você escolheu adicionar um produto.")
+            resposta = 0
+            break;
+        case 2:
+            alert("Você escolheu listar os produtos.")
+            resposta = 0
+            break;
+        case 3:
+            alert("Sistema encerrado")
+            menu = false
+            break;
+        default:
+            alert("Você não escolheu uma opção válida.")
+            break;
+    }
 }
-
-alert(mensagem);
