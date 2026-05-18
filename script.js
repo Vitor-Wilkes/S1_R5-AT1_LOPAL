@@ -2,7 +2,7 @@ let soma = 0;
 let contador = 0;
 let media;
 let num;
-do {
+do { //Do while, repete a função dele uma vez (obrigatoriamente) e depois repete se a condição for verdadeira
     num = Number(prompt("Digite um número(Digite 0 para encerar):"))
     while(isNaN(num)) {
         alert("Digite números válidos")
